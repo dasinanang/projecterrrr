@@ -1,0 +1,9 @@
+{
+  "name": "lab-loan",
+  "version": "1.0.0",
+  "description": "Peminjaman Alat Lab - CIT22103 Cloud Computing",
+  "private": true,
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0"
+  }
+}
