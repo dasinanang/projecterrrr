@@ -7,10 +7,15 @@ exports.handler = async (event) => {
     return json(405, { error: "Method tidak diizinkan" });
   }
 
-  const { data, error } = await db.from("users").select("user_id, name, role").order("user_id");
+  const { data, error } = await db
+    .from("users")
+    .select("user_id, name, role")
+    .order("user_id");
+
   if (error) {
-    console.error(error);
+    console.error("Error fetch users:", error.message);
     return json(500, { error: "Gagal mengambil data pengguna" });
   }
+
   return json(200, data);
 };
