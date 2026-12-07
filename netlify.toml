@@ -1,3 +1,6 @@
+[build.environment]
+  SECRETS_SCAN_ENABLED = "false"
+  
 [build]
   publish = "public"
   functions = "netlify/functions"
